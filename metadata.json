@@ -1,0 +1,8 @@
+{
+  "uuid": "docker-status@local",
+  "name": "Docker Status",
+  "description": "Shows a Docker icon in the top bar",
+  "version": 2,
+  "shell-version": ["49"],
+  "url": "https://github.com/yourname/docker-status"
+}
